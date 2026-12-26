@@ -53,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0744-find-smallest-letter-greater-than-target](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0994-rotting-oranges](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1037-valid-boomerang](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/1037-valid-boomerang/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -162,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0048-rotate-image/) | Medium |
 | [0733-flood-fill](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0733-flood-fill/) | Easy |
+| [0994-rotting-oranges](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
@@ -181,6 +183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0100-same-tree](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0100-same-tree/) | Easy |
 | [0733-flood-fill](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0733-flood-fill/) | Easy |
+| [0994-rotting-oranges](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
