@@ -177,15 +177,25 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0100-same-tree/) | Easy |
+| [0684-redundant-connection](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0733-flood-fill/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0100-same-tree/) | Easy |
+| [0684-redundant-connection](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0100-same-tree/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0684-redundant-connection](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0684-redundant-connection/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0684-redundant-connection](https://github.com/anishanish2615-ui/PROBLEMS/tree/main/0684-redundant-connection/) | Medium |
 <!---LeetCode Topics End-->
